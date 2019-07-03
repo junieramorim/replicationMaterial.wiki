@@ -5,3 +5,5 @@ We are using the same base structure of UAV simulation with an agent based syste
 The concept is to change the C2 Approach presented by _Alberts et al._ (Edge, Collaborative, Coordinated, De-Conflicted and Conflicted) and collect results related to the mission accomplishment and quality related to the sensor and task association.
 
 The source code modified can be found at /c2_agility directory.
+
+<<Under construction >>
