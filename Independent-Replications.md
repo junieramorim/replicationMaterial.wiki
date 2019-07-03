@@ -13,8 +13,8 @@ _Swarm-GAP is a heuristic that combines a swarm intelligence strategy with the g
 
 All data obtained during the reproduction and replications made in this work can be found here. This aims to permit the experiments reproduction and validation. The Material are organized as follow:
 
-Original algoritm implemented in NetLogo (5.3)
-Modified algorithm proposed implemented in NetLogo (5.3)
-Reproduction results
-#Under construction#
+1. Source code used to reproduct the original experiments made by _Schwarzrock et al._: /
 
+2. Source code creating a dynamic scenario (independent replication): /
+
+ 
