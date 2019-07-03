@@ -18,5 +18,3 @@ Modified algorithm proposed implemented in NetLogo (5.3)
 Reproduction results
 #Under construction#
 
-
-# 3. C2 Approach 
