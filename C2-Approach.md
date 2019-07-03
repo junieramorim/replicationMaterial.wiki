@@ -6,4 +6,4 @@ The concept is to change the C2 Approach presented by _Alberts et al._ (Edge, Co
 
 The source code modified can be found at /c2_agility directory.
 
-<Under construction>
+-- Under construction --
